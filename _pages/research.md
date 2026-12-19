@@ -6,6 +6,14 @@ permalink: /research/
 
 ## Publications
 
+- D. Bär, F. Corso, G. De Francisci Morales, S. Feuerriegel, F. Pierri  
+[“Gender-based discrepancies in the algorithmic delivery of political ads on social media”](https://arxiv.org/abs/2606.10834)  
+CHI '27: ACM Conference on Human Factors in Computing Systems, pp. \_−\_, Pittsburgh, 2027.
+
+- J. Lenti, G. De Francisci Morales  
+[“Estimating Parameters of Agent-Based Models from Data: A Methodological Review”](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6275619)  
+PhysRep: Physics Reports, \_:[\_], 2027.
+
 - F. Corso, C. Bono, F. Pierri, G. De Francisci Morales   
 [“Comparing Fine Tuned Embeddings and Large Language Models for Detecting Multimodal Online Conspiracy Theories”](https://doi.org/10.1007/s44163-026-02723-w)  
 DAI: Discover Artificial Intelligence, 6:1917, 2026.
@@ -29,10 +37,6 @@ EMNLP '26: Conference on Empirical Methods in Natural Language Processing, pp. 2
 - M. Bianchetti, G. D'Acunto, G. De Francisci Morales, Y. Kuroki, M. Scaringi, F. Vitale  
 [“Risk-Aware Trading Portfolio Optimization”](https://arxiv.org/abs/2503.04662)  
 ANOR: Annals of Operations Research, 2026.
-
-- D. Bär, F. Corso, G. De Francisci Morales, S. Feuerriegel, F. Pierri  
-[“Gender-based discrepancies in the algorithmic delivery of political ads on social media”](https://arxiv.org/abs/2606.10834)  
-arXiv:2606.10834, 2026.
 
 - A. Cercas Curry, L. La Cava, L. M. Aiello, G. De Francisci Morales  
 [“Learning Perspectivist Social Meaning via Demographic-Conditioned Fusion Embeddings”](https://arxiv.org/abs/2606.07123)  
@@ -61,10 +65,6 @@ ICWSM '26: International AAAI Conference on Web and Social Media, pp. 174−185,
 - S. Feuerriegel, C. Barrie, M. J. Crockett, L. K. Globig, K. L. McLoughlin, D. M. Mirea, A. Spirling, D. Yang, T. Althoff, M. Antoniak, L. P. Argyle, A. Ashokkumar, M. Atari, H. Bailey, K. Bauer, U. Bhatt, H. Daumé III, G. De Francisci Morales, M. Dehghani, D. Dillion, J. C. Eichstaedt, K. Forster, D. Geissler, K. Gray, T. L. Griffiths, J. Hartmann, O. P. Hauser, J. K. He, F. Holzmeister, A. H.-C. Hwang, T. Hu, A. A. Ivanova, N. Köbis, Y. Kyrychenko, H. Lakkaraju, A. Maarouf, S. Maier, L. Meincke, R. Mihalcea, B. Mittelstadt, S. M. Mohammad, M. Naaman, O. Netzer, D. C. Ong, B. Plank, F. Pierri, I. Rahwan, C. E. Robertson, D. M. Rothschild, M. J. Salganik, E. Schulz, C. Shah, Y. R. Shrestha, E. Shutova, A. A. Siegel, H. Sun, M. Toetzke, J. J. Van Bavel, M. Vaccaro, J. W. Vaughan, E. Vayena, B. Vecchione, A. Wang, R. West, R. Willer, D. U. Wulff, S. Zhang, S. Rathje, M. H. Ribeiro  
 [“GUIDE-LLM: A reporting checklist for LLMs in behavioural science”](https://www.llm-checklist.com)  
 NatHB: [Nature Human Behaviour](https://doi.org/10.1038/s41562-026-02492-7), 2026.
-
-- J. Lenti, G. De Francisci Morales  
-[“Estimating Parameters of Agent-Based Models from Data: A Methodological Review”](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6275619)  
-PhysRep: Physics Reports, (under review), 2026.
 
 - C. Borile, J. Lenti, V. Ghidini, C. Monti, G. De Francisci Morales  
 [“Bias and Identifiability in the Bounded Confidence Model”](https://arxiv.org/abs/2506.11751)  
